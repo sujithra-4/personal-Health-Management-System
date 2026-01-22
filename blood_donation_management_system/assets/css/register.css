@@ -1,0 +1,106 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form Container */
+form {
+    background: #ffffff;
+    padding: 20px 15px; /* Reduce the padding for a smaller container */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 300px; /* Smaller width for the container */
+    width: 100%;
+    text-align: left; /* Align text and labels to the left */
+    position: relative; /* Position the container relative to merge the heading */
+}
+
+/* Form Header */
+h2 {
+    color: #ffffff;
+    background-color: #007bff; /* Blue background for the heading */
+    margin: 0; /* Remove default margin */
+    padding: 10px; /* Add padding for spacing */
+    font-size: 1.3rem; /* Smaller font size for the header */
+    text-align: center; /* Center the text */
+    border-radius: 8px 8px 0 0; /* Rounded corners to match the container */
+    position: absolute; /* Position it at the top of the form container */
+    top: 0; /* Align it with the top of the container */
+    left: 0;
+    right: 0;
+    z-index: 1; /* Ensure it appears above other elements */
+}
+
+/* Labels */
+form label {
+    display: block; /* Ensure labels are displayed on their own line above inputs */
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem; /* Slightly smaller font size for labels */
+    color: #333;
+}
+
+/* Input Fields */
+form input,
+form select,
+form textarea {
+    width: 100%; /* Input fields take up the full width */
+    padding: 8px; /* Reduce padding for smaller input fields */
+    margin-bottom: 10px; /* Reduce spacing between inputs */
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 0.9rem; /* Slightly smaller font size for inputs */
+    box-sizing: border-box; /* Ensure padding does not affect element size */
+}
+
+/* Textarea */
+form textarea {
+    resize: none; /* Disable resizing for consistent layout */
+    height: 60px; /* Reduce height for smaller textarea */
+}
+
+/* Button Styling */
+form button {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 10px; /* Reduce padding for a smaller button */
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem; /* Slightly smaller font size for the button */
+    cursor: pointer;
+    width: 100%; /* Make the button full width */
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Conditional Fields */
+#donor-fields,
+#admin-fields {
+    margin-top: 10px; /* Reduce spacing above additional fields */
+    padding: 8px; /* Reduce padding inside additional fields */
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background: #f9f9f9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        padding: 15px 10px; /* Adjust padding for smaller screens */
+    }
+
+    h2 {
+        font-size: 1.2rem; /* Adjust font size for smaller screens */
+    }
+}

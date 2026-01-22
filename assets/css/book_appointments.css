@@ -1,0 +1,163 @@
+/* General Reset */
+body, h1, form, label, select, input, button, a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Ensures padding and border are included in width and height */
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(to bottom right, #f7f9fc, #e6f0ff); /* Subtle gradient background */
+    color: #333; /* Dark gray text color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh; /* Full viewport height */
+    animation: fadeIn 1s ease-in-out; /* Body fade-in animation */
+}
+
+/* Main Heading */
+h1 {
+    font-size: 2rem;
+    color: #ffffff; /* White text for the heading */
+    background-color: #0056b3; /* Dark blue background for heading */
+    padding: 15px 20px; /* Add padding for spacing */
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    width: 100%; /* Make the heading span the full page width */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for the heading */
+    animation: fadeInDown 1s ease-out; /* Heading animation */
+    position: sticky; /* Sticky positioning to keep the heading at the top of the page */
+    top: 0;
+    z-index: 10; /* Ensure it stays above other elements */
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff; /* White background for the form */
+    padding: 20px;
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 100%;
+    max-width: 400px; /* Limit form width */
+    margin-top: 20px; /* Add spacing below the heading */
+    animation: slideInUp 1s ease-in-out; /* Form animation */
+}
+
+/* Form Label Styling */
+form label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Form Input, Select, and Button Styling */
+form select, form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow on inputs */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+form select, form input {
+    cursor: pointer; /* Pointer cursor for inputs and dropdown */
+}
+
+form select:focus, form input:focus {
+    border-color: #0056b3; /* Blue border on focus */
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 86, 179, 0.5); /* Blue glow on focus */
+    transform: scale(1.02); /* Slight zoom-in effect on focus */
+}
+
+form button {
+    background-color: #0056b3; /* Blue background for buttons */
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+form button:hover {
+    background-color: #004494; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight zoom-in effect on hover */
+}
+
+/* Back to Dashboard Link */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #0056b3; /* Blue text for links */
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+    animation: fadeIn 2s ease-in-out; /* Link fade-in animation */
+}
+
+a:hover {
+    color: #004494; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight zoom-in effect on hover */
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        width: 90%; /* Reduce form width on smaller screens */
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    form label, form select, form input, form button {
+        font-size: 0.9rem;
+    }
+}

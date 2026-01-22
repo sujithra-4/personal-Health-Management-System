@@ -1,0 +1,155 @@
+/* General Reset */
+body, h1, table, th, td, a {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Ensures padding and border are included in width and height */
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(to bottom right, #f7f9fc, #e6f0ff); /* Subtle gradient background */
+    color: #333; /* Dark gray text color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh; /* Full viewport height */
+    animation: fadeIn 1s ease-in-out; /* Body fade-in animation */
+}
+
+/* Main Heading */
+h1 {
+    font-size: 2rem;
+    color: #ffffff; /* White text for the heading */
+    background-color: #0056b3; /* Dark blue background for heading */
+    padding: 15px 20px; /* Add padding for spacing */
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    width: 100%; /* Make the heading span the full page width */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for the heading */
+    animation: fadeInDown 1s ease-out; /* Heading animation */
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    max-width: 800px; /* Limit table width */
+    border-collapse: collapse;
+    background-color: #ffffff; /* White background for the table */
+    border-radius: 8px;
+    overflow: hidden; /* Round off the edges */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    font-size: 1rem;
+    margin-bottom: 20px;
+    animation: slideInUp 1s ease-out; /* Table animation */
+}
+
+/* Table Header Styling */
+table th {
+    background-color: #0056b3; /* Blue background for headers */
+    color: #ffffff; /* White text for headers */
+    font-weight: bold;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table Row Styling */
+table tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Light gray for odd rows */
+}
+
+table tr:nth-child(even) {
+    background-color: #ffffff; /* White for even rows */
+}
+
+table tr:hover {
+    background-color: #e0f0ff; /* Soft blue highlight on hover */
+    transform: scale(1.02); /* Slight zoom-in effect */
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Smooth transitions */
+}
+
+/* Table Cell Styling */
+table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd; /* Light border between cells */
+    word-wrap: break-word; /* Ensure long text wraps within the cell */
+    max-width: 200px; /* Limit the width of cells containing long text */
+    animation: fadeIn 1s ease-in-out; /* Row fade-in animation */
+}
+
+/* Back to Dashboard Link */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #0056b3; /* Blue text for links */
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+    animation: fadeIn 2s ease-in-out; /* Link fade-in animation */
+}
+
+a:hover {
+    color: #004494; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight zoom-in effect on hover */
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table {
+        width: 90%; /* Reduce table width on smaller screens */
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    table th, table td {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    table td {
+        max-width: 150px; /* Further reduce cell width on very small screens */
+    }
+}

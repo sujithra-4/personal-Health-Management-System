@@ -1,0 +1,119 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 10px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-sizing: border-box; /* Prevent overflow due to padding */
+}
+
+/* Header Title */
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Logout Button */
+header .logout {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    background-color: #dc3545;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    white-space: nowrap; /* Prevent text from wrapping */
+}
+
+header .logout:hover {
+    background-color: #b02a37; /* Darker red on hover */
+}
+
+/* Dashboard Container */
+.dashboard-container {
+    margin-top: 80px; /* Add margin to avoid overlapping with the fixed header */
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Dashboard Header */
+.dashboard-container h2 {
+    color: #007bff;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.dashboard-container p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Options Styling */
+.options {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column; /* Ensure items are in a vertical list */
+    gap: 15px; /* Add spacing between links */
+}
+
+.options a {
+    display: block;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    text-align: center; /* Center align the text */
+}
+
+.options a:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    header .logout {
+        font-size: 0.9rem;
+        padding: 5px 10px;
+    }
+
+    .dashboard-container h2 {
+        font-size: 1.2rem;
+    }
+
+    .options a {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+}

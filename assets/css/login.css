@@ -1,0 +1,149 @@
+/* General reset */
+body, h1, form, input, button, label {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Ensures padding and border are included in width and height */
+}
+
+/* Body styling with mild blue background */
+body {
+    background-color: #e6f7ff; /* Mild blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* Stack heading and form vertically */
+    min-height: 100vh; /* Ensure the body takes at least the full viewport height */
+    padding: 20px; /* Add padding to prevent content from touching the edges */
+}
+
+/* Heading styling */
+h1 {
+    font-size: 1.8rem;
+    color: #007acc; /* Blue color for heading */
+    margin-bottom: 20px; /* Add spacing below the heading */
+    background-color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s ease-in-out; /* Fade-in animation for the heading */
+}
+
+/* Form container */
+form {
+    background-color: #ffffff;
+    padding: 20px 30px; /* Reduced padding for a smaller form */
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px; /* Reduced max-width for a smaller container */
+    animation: slideIn 1.5s ease-out; /* Slide-in animation for the form */
+    text-align: left; /* Align form contents to the left */
+}
+
+/* Label styling */
+label {
+    display: block;
+    font-size: 0.9rem; /* Slightly smaller font size */
+    color: #333;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Input fields styling */
+input {
+    width: 100%;
+    padding: 8px; /* Reduced padding */
+    margin-bottom: 12px; /* Reduced spacing between inputs */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem; /* Slightly smaller font size */
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    animation: fadeInUp 1.5s ease-out; /* Fade-in animation for inputs */
+}
+
+input:focus {
+    border-color: #007acc;
+    box-shadow: 0 0 5px rgba(0, 122, 204, 0.5);
+    outline: none;
+}
+
+/* Button styling */
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007acc;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    animation: fadeInUp 1.5s ease-out; /* Fade-in animation */
+}
+
+button:hover {
+    background-color: #005a99;
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+/* Animations */
+
+/* Slide-in animation for the form */
+@keyframes slideIn {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Fade-in animation for elements */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Fade-in-up animation for inputs and buttons */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    form {
+        width: 90%;
+        padding: 15px 20px; /* Reduced padding for smaller screens */
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    label {
+        font-size: 0.8rem; /* Slightly smaller font size for labels */
+    }
+
+    input, button {
+        font-size: 0.8rem; /* Slightly smaller font size for inputs and buttons */
+    }
+
+    button {
+        width: 100%;
+    }
+}
